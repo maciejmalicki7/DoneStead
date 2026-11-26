@@ -1,0 +1,17 @@
+# Pretty URLs -> files in /pages (status 200 = rewrite, address bar unchanged)
+/about  /pages/about.html  200
+/awaab-damp-check  /pages/awaab-damp-check.html  200
+/client-login  /pages/client-login.html  200
+/contact  /pages/contact.html  200
+/cookie-policy  /pages/cookie-policy.html  200
+/damp-mould-solutions-london  /pages/damp-mould-solutions-london.html  200
+/end-of-tenancy-void-works  /pages/end-of-tenancy-void-works.html  200
+/gas-safety-eicr-compliance-london  /pages/gas-safety-eicr-compliance-london.html  200
+/photo-terms  /pages/photo-terms.html  200
+/pricing  /pages/pricing.html  200
+/privacy-policy  /pages/privacy-policy.html  200
+/pro-login  /pages/pro-login.html  200
+/property-maintenance-london  /pages/property-maintenance-london.html  200
+/refurbishments-extensions  /pages/refurbishments-extensions.html  200
+/terms-and-conditions  /pages/terms-and-conditions.html  200
+/thank-you  /pages/thank-you.html  200
